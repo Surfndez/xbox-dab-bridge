@@ -18,7 +18,7 @@
     "promisify-child-process": "^4.1.1",
     "serialize-error": "^8.0.1",
     "tcp-port-used": "^1.0.2",
-    "uuid": "^8.3.2",
+    "uuid": "^14.0.0",
     "ws": "^8.17.0"
   },
   "devDependencies": {
